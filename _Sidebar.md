@@ -1,1 +1,1 @@
-### _**Epic Ninja wiki**_
+# Epic Ninja wiki
